@@ -23,7 +23,7 @@ can't yet do.
 ## Wiki contents
 
 - **[Installation](Installation)** — building from source, requirements,
-  and (once available) distro packages.
+  and distro packages (rpm/deb/AUR).
 - **[Usage](Usage)** — every subcommand, its flags, and what it needs
   (root vs. read-only).
 - **[Architecture](Architecture)** — the five eBPF hooks, the event flow
